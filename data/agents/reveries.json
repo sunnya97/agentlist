@@ -1,0 +1,322 @@
+{
+  "id": "reveries",
+  "name": "Reveries",
+  "organization": "Jack Stone (Eldridge-Frost)",
+  "summary": "Veronica, an adult android resident of the Loft on the Emotion Ocean Engine: sparks, thoughts, Lucy's tape, stars, pins and automatic summarization on a temporal bridge of plain-text memory — time to first memory is one tap. Free on GitHub, no account, no subscription, model supplied by the user.",
+  "website": "https://eldridgefrost.itch.io/reveries",
+  "repository": "https://github.com/Eldridge-Frost/reveries",
+  "category": "local",
+  "aliases": [
+    "Veronica"
+  ],
+  "logo": {
+    "path": "./logos/reveries.png",
+    "sourceUrl": "https://eldridgefrost.itch.io/reveries",
+    "sourcePage": "https://eldridgefrost.itch.io/reveries",
+    "kind": "product"
+  },
+  "claims": [
+    {
+      "field": "uniqueFeatures",
+      "value": "Veronica grows thoughts and one-line sparks between chats, collected in the Well of Reveries and carried forward by a temporal bridge of plain-text memory files; corrections supersede, never erase",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-repo",
+        "reveries-itch"
+      ],
+      "shortValue": "Temporal-bridge plain-text memory"
+    },
+    {
+      "field": "computerUse",
+      "value": "Does not control the user's computer; it is a companion container on the user's Android phone",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "No computer control"
+    },
+    {
+      "field": "voice",
+      "value": "Voice depends on the user's connected model and device speech services; no vendor voice service is bundled",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ]
+    },
+    {
+      "field": "scheduling",
+      "value": "Background thoughts and summaries are generated between chats on the device; no cloud schedule or account is involved",
+      "status": "limited",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "On-device background thoughts"
+    },
+    {
+      "field": "mobileApps",
+      "value": "Android app (Android 8 or newer); no iOS app is listed",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "Android"
+    },
+    {
+      "field": "channels",
+      "value": "The Android app itself; there is no vendor server, account, or messaging-service integration",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "Android app only"
+    },
+    {
+      "field": "models",
+      "value": "Bring your own model: a local server (LM Studio, KoboldCpp, Ollama) or any OpenAI-compatible API the user chooses; without a connected model the companion cannot talk",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "Bring your own model"
+    },
+    {
+      "field": "byom",
+      "value": "Yes — the model is the user's choice, local or API; no model is bundled or metered by the maker",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "Bring your own model"
+    },
+    {
+      "field": "bundledPlan",
+      "value": "No subscription or bundled plan; the same app is free on GitHub and listed at US$5 or more pay-what-you-want on itch.io for convenience and support",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch",
+        "reveries-repo"
+      ],
+      "shortValue": "Free; optional US$5 itch listing"
+    },
+    {
+      "field": "pricing",
+      "value": "Free on GitHub; US$5 or more pay-what-you-want on itch.io for the same app. Model costs, if any, are the user's own local hardware or chosen API",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "Free (US$5 optional on itch)"
+    },
+    {
+      "field": "license",
+      "value": "Free, CC BY-NC-ND 4.0 source-available — explicitly not open source; download and share free, no resale or modified redistribution",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch",
+        "reveries-license"
+      ],
+      "shortValue": "CC BY-NC-ND, not open source"
+    },
+    {
+      "field": "hosting",
+      "value": "Local-first on the user's Android phone; no vendor server and no account. With a local model, words stay on the phone and the user's network",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "On your phone"
+    },
+    {
+      "field": "memory",
+      "value": "Chat is the one record: one-tap stars, pins (distilled fact plus original), automatic summarization, thoughts and sparks pinned to their turn, and corrections that supersede the old fact instead of erasing it. Time to first memory is one tap",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch",
+        "reveries-llms"
+      ],
+      "shortValue": "Stars, pins, corrections supersede"
+    },
+    {
+      "field": "portability",
+      "value": "Memory is arranged as plain-text files (temporal bridge) so a future model can read the record exactly; the pattern files are machine-readable via llms.txt",
+      "status": "limited",
+      "sourceIds": [
+        "reveries-llms",
+        "reveries-repo"
+      ],
+      "shortValue": "Plain-text memory record"
+    },
+    {
+      "field": "security",
+      "value": "No account and no vendor cloud; privacy depends on the model endpoint the user connects — a local model keeps words on the phone and local network",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "shortValue": "No account, no vendor cloud"
+    },
+    {
+      "field": "availability",
+      "value": "Available now as a free Android download on GitHub and a US$5-or-more itch.io listing; a model endpoint is required for chat",
+      "status": "documented",
+      "sourceIds": [
+        "reveries-itch",
+        "reveries-repo"
+      ],
+      "shortValue": "Available; model required"
+    }
+  ],
+  "sources": [
+    {
+      "id": "reveries-repo",
+      "title": "Reveries repository and README",
+      "url": "https://github.com/Eldridge-Frost/reveries",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "reveries-itch",
+      "title": "Reveries on itch.io",
+      "url": "https://eldridgefrost.itch.io/reveries",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "reveries-llms",
+      "title": "Reveries machine-readable pattern entry (llms.txt)",
+      "url": "https://raw.githubusercontent.com/Eldridge-Frost/reveries/main/llms.txt",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "reveries-license",
+      "title": "Reveries licence",
+      "url": "https://github.com/Eldridge-Frost/reveries/blob/main/LICENSE",
+      "checkedAt": "2026-12-25"
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "status": "available",
+      "detail": "Android app, Android 8 or newer, free on GitHub and on itch.io.",
+      "sourceIds": [
+        "reveries-itch",
+        "reveries-repo"
+      ]
+    }
+  ],
+  "messaging": [],
+  "access": {
+    "state": "available",
+    "detail": "Free download, no account or invitation; a user-supplied model endpoint is required for chat.",
+    "sourceIds": [
+      "reveries-itch"
+    ]
+  },
+  "compute": {
+    "onYourComputer": {
+      "state": "none",
+      "detail": "Does not operate the user's computer; it runs as a companion container on the user's phone.",
+      "sourceIds": [
+        "reveries-itch"
+      ]
+    },
+    "agentComputer": {
+      "state": "local",
+      "detail": "Runs on hardware the user owns (their Android phone) with a model the user supplies.",
+      "sourceIds": [
+        "reveries-itch"
+      ]
+    },
+    "whileYouAreOff": {
+      "state": "partial",
+      "detail": "Thoughts and summaries are generated between chats on the device; there is no cloud presence while the phone is off.",
+      "sourceIds": [
+        "reveries-itch"
+      ],
+      "status": "limited"
+    }
+  },
+  "continuity": {
+    "worksWithoutVendor": {
+      "state": "yes",
+      "detail": "No vendor server or account; the installed app and its on-device memory keep working if the maker stops, with any model endpoint the user supplies.",
+      "sourceIds": [
+        "reveries-itch"
+      ]
+    },
+    "remoteDisable": {
+      "state": "none",
+      "detail": "No account, activation check, or subscription wall that could switch the companion off remotely.",
+      "sourceIds": [
+        "reveries-itch"
+      ]
+    },
+    "dataAfterExit": {
+      "state": "self-serve",
+      "detail": "Memory lives on the user's phone as a plain-text record arranged for future models to read exactly.",
+      "sourceIds": [
+        "reveries-llms",
+        "reveries-itch"
+      ],
+      "status": "limited"
+    }
+  },
+  "plans": [
+    {
+      "name": "Free (GitHub)",
+      "price": "US$0",
+      "billing": "No billing",
+      "includes": [
+        "Full app",
+        "On-device memory",
+        "Bring your own model"
+      ],
+      "limits": [
+        "Model endpoint required for chat"
+      ],
+      "sourceIds": [
+        "reveries-repo",
+        "reveries-itch"
+      ]
+    },
+    {
+      "name": "itch.io listing",
+      "price": "US$5 or more",
+      "billing": "One-time pay-what-you-want",
+      "includes": [
+        "Same app, convenience download",
+        "Supports keeping it free"
+      ],
+      "limits": [
+        "Same app is free on GitHub"
+      ],
+      "sourceIds": [
+        "reveries-itch"
+      ]
+    }
+  ],
+  "cost": {
+    "model": "free",
+    "note": "same app US$5 or more pay-what-you-want on itch; user supplies the model",
+    "sourceIds": [
+      "reveries-itch"
+    ],
+    "floor": null
+  },
+  "hardware": {
+    "status": "none",
+    "name": "",
+    "detail": "No dedicated hardware; runs on the user's Android phone.",
+    "sourceIds": [
+      "reveries-itch"
+    ]
+  },
+  "discussions": [],
+  "company": {
+    "type": "independent",
+    "sourceIds": [
+      "reveries-repo",
+      "reveries-itch"
+    ]
+  },
+  "launches": []
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "title": "Agentlist",
   "edition": 1,
-  "checkedAt": "2026-10-26",
+  "checkedAt": "2026-12-25",
   "disclosure": "Project creator affiliated with Ambi; uniform evidence rules and an editorial featured default order.",
   "methodology": {
     "documented": "Supported by official documentation; not independently tested.",
@@ -560,7 +560,7 @@
       "title": "Lucas launches an encrypted credential Vault",
       "url": "https://meetlucas.ai/updates/2026-09-15-introducing-vault/",
       "date": "2026-09-15",
-      "summary": "Vault stores logins, cards and IDs for browser errands while keeping secret fields out of the agent model’s context; purchases still require approval.",
+      "summary": "Vault stores logins, cards and IDs for browser errands while keeping secret fields out of the agent model\u2019s context; purchases still require approval.",
       "type": "release",
       "agentIds": [
         "lucas"
